@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.GabrielPortes_SilkSongs">
         <activity
+            android:name=".silkSong"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>

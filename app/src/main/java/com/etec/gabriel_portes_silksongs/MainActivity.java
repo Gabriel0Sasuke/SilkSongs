@@ -8,6 +8,10 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+// Importações
+import android.os.Handler;
+import android.content.Intent;
+
 public class MainActivity extends AppCompatActivity {
 
     @Override
@@ -20,5 +24,11 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+        // Codigo
+        new Handler().postDelayed(() -> {
+            Intent intent = new Intent(MainActivity.this, silkSong.class);
+            startActivity(intent);
+        }, 3000);
+
     }
 }
