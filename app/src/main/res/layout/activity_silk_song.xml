@@ -6,28 +6,314 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/wallpaper"
+    android:textAlignment="center"
     tools:context=".silkSong">
 
-    <ImageView
-        android:id="@+id/imageView4"
-        android:layout_width="wrap_content"
-        android:layout_height="200dp"
-        android:layout_marginTop="7dp"
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:srcCompat="@drawable/titulo" />
+        app:layout_constraintTop_toTopOf="parent">
 
-    <TextView
-        android:id="@+id/textView"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="40dp"
-        android:layout_marginTop="200dp"
-        android:fontFamily="@font/trajanpro"
-        android:text="Sons de Silksong"
-        android:textAppearance="@style/TextAppearance.AppCompat.Display1"
-        android:textColor="@color/white"
-        app:layout_constraintStart_toStartOf="@+id/imageView4"
-        app:layout_constraintTop_toTopOf="parent" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingLeft="1dp"
+            android:paddingRight="1dp">
 
+            <ImageView
+                android:id="@+id/titleImg"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="7dp"
+                android:rotationX="0"
+                android:rotationY="0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/titulo" />
+
+            <TextView
+                android:id="@+id/titleFont"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:fontFamily="@font/trajanpro"
+                android:text="Sons de Silksong"
+                android:textAppearance="@style/TextAppearance.AppCompat.Display1"
+                android:textColor="@color/white"
+                app:layout_constraintStart_toStartOf="@+id/titleImg"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <androidx.gridlayout.widget.GridLayout
+                android:id="@+id/Sons"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:columnCount="2"
+                app:layout_constraintTop_toBottomOf="@+id/titleFont"
+                app:useDefaultMargins="true"
+                tools:layout_editor_absoluteX="129dp">
+
+                <LinearLayout
+                    android:id="@+id/Guarana"
+                    android:layout_width="190dp"
+                    android:layout_height="240dp"
+                    android:onClick="tocarSom"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/guaranaImg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="200dp"
+                        app:srcCompat="@drawable/guarana" />
+
+                    <TextView
+                        android:id="@+id/guaranaText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/trajanproregular"
+                        android:text="Guarana"
+                        android:textAlignment="center"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/Skill"
+                    android:layout_width="190dp"
+                    android:layout_height="240dp"
+                    android:onClick="tocarSom"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/SkillImg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="200dp"
+                        app:srcCompat="@drawable/aaaaaaaaaaaskill" />
+
+                    <TextView
+                        android:id="@+id/SkillText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/trajanproregular"
+                        android:text="Skill"
+                        android:textAlignment="center"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/Besta"
+                    android:layout_width="190dp"
+                    android:layout_height="240dp"
+                    android:onClick="tocarSom"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/bestaImg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="200dp"
+                        app:srcCompat="@drawable/besta" />
+
+                    <TextView
+                        android:id="@+id/bestaText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/trajanproregular"
+                        android:text="Eiraaa"
+                        android:textAlignment="center"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/Die"
+                    android:layout_width="190dp"
+                    android:layout_height="240dp"
+                    android:onClick="tocarSom"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/dieImg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="200dp"
+                        app:srcCompat="@drawable/die" />
+
+                    <TextView
+                        android:id="@+id/dieText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/trajanproregular"
+                        android:text="Morte"
+                        android:textAlignment="center"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/Lace"
+                    android:layout_width="190dp"
+                    android:layout_height="240dp"
+                    android:onClick="tocarSom"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/laceImg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="200dp"
+                        app:srcCompat="@drawable/lace" />
+
+                    <TextView
+                        android:id="@+id/laceText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/trajanproregular"
+                        android:text="Lace"
+                        android:textAlignment="center"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/LaceSombria"
+                    android:layout_width="190dp"
+                    android:layout_height="240dp"
+                    android:onClick="tocarSom"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/lacesombriaImg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="200dp"
+                        app:srcCompat="@drawable/lacesombria" />
+
+                    <TextView
+                        android:id="@+id/lacesombriaText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/trajanproregular"
+                        android:text="Lace Sombria"
+                        android:textAlignment="center"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/MaeSeda"
+                    android:layout_width="190dp"
+                    android:layout_height="240dp"
+                    android:onClick="tocarSom"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/maesedaImg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="200dp"
+                        app:srcCompat="@drawable/maeseda" />
+
+                    <TextView
+                        android:id="@+id/maesedaText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/trajanproregular"
+                        android:text="Mãe Seda"
+                        android:textAlignment="center"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/Shakra"
+                    android:layout_width="190dp"
+                    android:layout_height="240dp"
+                    android:onClick="tocarSom"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/shakraImg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="200dp"
+                        app:srcCompat="@drawable/shakra" />
+
+                    <TextView
+                        android:id="@+id/shakraText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/trajanproregular"
+                        android:text="Shakra"
+                        android:textAlignment="center"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/Garmond"
+                    android:layout_width="190dp"
+                    android:layout_height="240dp"
+                    android:onClick="tocarSom"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/garmondImg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="200dp"
+                        app:srcCompat="@drawable/garmond" />
+
+                    <TextView
+                        android:id="@+id/garmondText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/trajanproregular"
+                        android:text="Garmond"
+                        android:textAlignment="center"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/Sherma"
+                    android:layout_width="200dp"
+                    android:layout_height="240dp"
+                    android:onClick="tocarSom"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/shermaImg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="200dp"
+                        app:srcCompat="@drawable/sherma" />
+
+                    <TextView
+                        android:id="@+id/shermaText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/trajanproregular"
+                        android:text="Sherma Goat"
+                        android:textAlignment="center"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+
+                </LinearLayout>
+
+            </androidx.gridlayout.widget.GridLayout>
+        </LinearLayout>
+    </ScrollView>
 </androidx.constraintlayout.widget.ConstraintLayout>
